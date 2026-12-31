@@ -2,7 +2,7 @@
 
 Start with the requested scope. For an unqualified update, review all three guides. Use the current session to recover newly verified methods, corrections, and user decisions that a repository diff would miss.
 
-Compare relevant claims with current project files and the local environment. Trace changed commands and paths to their definitions. Reuse existing execution evidence only within its original scope. Never replay a workflow to refresh evidence. Follow dependencies across guides and flag related changes outside an explicitly limited scope.
+Apply the information access rules to existing guides and new evidence. Compare claims with non-sensitive project declarations and tool metadata. Keep protected settings as names and documentation references even if a previous guide included values. Trace changed commands and paths to their definitions. Reuse existing execution evidence only within its original scope. Never replay a workflow to refresh evidence. Follow dependencies across guides and flag related changes outside an explicitly limited scope.
 
 Preserve personal preferences and intentional exceptions. If fresh evidence conflicts with an important user decision, explain the conflict and ask before changing that decision. A temporary outage or expired login alone does not invalidate a procedure.
 
