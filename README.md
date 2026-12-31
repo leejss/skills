@@ -13,6 +13,7 @@ Reusable agent workflows for focused thinking, code understanding, durable knowl
 | Skill | Purpose |
 | --- | --- |
 | `chatwiki` | Use `$chatwiki` in Codex to turn a chat into a wiki with research sources and command results. |
+| `client-architecture` | Separate View, Domain, and Data responsibilities in web and native client code. |
 | `code-lore` | Extract project-agnostic, source-backed knowledge from selected code. |
 | `code-primer` | Build and save prerequisite learning paths for understanding selected code. |
 | `gatekeeper` | Decide which work to delegate and assess the results before integration. |
