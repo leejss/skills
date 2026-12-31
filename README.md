@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/needle-and-maze.png" width="320" alt="A needle and scarlet thread tracing a path through a circular maze">
+</p>
+
 # Agent Skills
 
 [![skills.sh](https://skills.sh/b/leejss/skills)](https://skills.sh/leejss/skills)
