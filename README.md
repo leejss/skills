@@ -16,6 +16,7 @@ Reusable agent workflows for focused thinking, code understanding, durable knowl
 | `client-architecture` | Separate View, Domain, and Data responsibilities in web and native client code. |
 | `code-lore` | Extract project-agnostic, source-backed knowledge from selected code. |
 | `code-primer` | Build and save prerequisite learning paths for understanding selected code. |
+| `codeform` | Write and review Python, TypeScript, Swift, Go, and Rust code with consistent naming, formatting, and language idioms. |
 | `gatekeeper` | Decide which work to delegate and assess the results before integration. |
 | `recap` | Turn a conversation into a focused learning, project, handoff, or archive document. |
 | `runtime` | Use `$runtime build` and `$runtime update` to maintain personal guides for development, verification, deployment, and log lookup. |

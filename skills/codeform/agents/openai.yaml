@@ -1,0 +1,4 @@
+interface:
+  display_name: "codeform"
+  short_description: "Review naming, formatting, and language idioms"
+  default_prompt: "Use $codeform to review this change for naming, formatting, and language idioms while preserving behavior."
